@@ -1,0 +1,30 @@
+{
+  "name": "deepn",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DeePn \u2014 Your Private Emotional Vault",
+  "packageManager": "pnpm@9.15.4",
+  "engines": {
+    "node": ">=20.18.0",
+    "pnpm": ">=9.0.0"
+  },
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "typecheck": "turbo typecheck",
+    "lint": "turbo lint",
+    "format": "prettier --write .",
+    "db:generate": "pnpm --filter @deepn/database prisma:generate",
+    "db:migrate": "pnpm --filter @deepn/database prisma:migrate",
+    "db:studio": "pnpm --filter @deepn/database prisma:studio",
+    "worker:dev": "pnpm --filter @deepn/workers dev",
+    "test": "turbo test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "prettier": "^3.4.2",
+    "turbo": "^2.3.3",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
